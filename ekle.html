@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>Deneyim Ekle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>📝 Staj Deneyimini Paylaş</h2>
+
+<form id="deneyimForm">
+  <input type="text" id="firma" placeholder="Firma Adı" required><br><br>
+  <input type="text" id="sehir" placeholder="Şehir"><br><br>
+  <input type="text" id="bolum" placeholder="Bölüm"><br><br>
+
+  <textarea id="yorum" placeholder="Deneyimini yaz..." rows="5" required></textarea><br><br>
+<div id="sayac" style="text-align:right; font-size:14px; color:#94a3b8;">
+  0 karakter
+</div>
+
+  <label>Puan:</label>
+  <select id="puan">
+    <option value="1">1</option>
+    <option value="2">2</option>
+    <option value="3">3</option>
+    <option value="4">4</option>
+    <option value="5">5</option>
+  </select><br><br>
+
+  <label>Tekrar gider miydin?</label>
+  <select id="tekrar">
+    <option value="Evet">Evet</option>
+    <option value="Hayır">Hayır</option>
+  </select><br><br>
+
+  <button type="submit">Gönder</button>
+</form>
+
+<br>
+<a href="deneyimler.html">⬅ Deneyimleri Gör</a>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
